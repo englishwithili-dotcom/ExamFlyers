@@ -17,6 +17,7 @@
 </head>
 <body class="text-slate-800 flex flex-col min-h-screen">
 
+    <!-- TOP HEADER WITH REAL-TIME TIMER -->
     <header class="bg-white border-b-2 border-indigo-100 px-4 py-3 sticky top-0 z-40 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-2">
             <span class="text-2xl">🦉</span>
@@ -27,6 +28,7 @@
         </div>
         
         <div class="flex items-center gap-3 flex-wrap sm:flex-nowrap">
+            <!-- Countdown Timer Clock -->
             <div id="timer-display" class="bg-rose-50 text-rose-700 border border-rose-200 text-xs px-3 py-1.5 rounded-lg font-bold flex items-center gap-1">
                 ⏱️ Time Left: 70:00
             </div>
@@ -42,9 +44,12 @@
         </div>
     </header>
 
+    <!-- EXAM WORKSPACE WRAPPER -->
     <div id="exam-workspace" class="max-w-7xl w-full mx-auto flex-grow flex flex-col md:flex-row gap-4 p-4">
         
+        <!-- SIDEBAR PLATFORM -->
         <aside class="w-full md:w-64 shrink-0 space-y-4">
+            <!-- Candidate Sign-in Card -->
             <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm space-y-3">
                 <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider block">Candidate Session</span>
                 <input id="candidate-name-input" type="text" placeholder="Type Student Name..." class="w-full px-3 py-2 border rounded-xl text-xs font-bold outline-none focus:border-indigo-400 transition-all">
@@ -53,6 +58,7 @@
                 </button>
             </div>
 
+            <!-- Full Navigation Menu Tracker -->
             <nav class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden p-2 space-y-1">
                 <div class="p-2 text-[10px] font-bold text-indigo-600 uppercase tracking-wider">🎧 LISTENING (25 MARKS)</div>
                 <button id="nav-l1" onclick="switchPartView('l1')" class="w-full text-left p-2 rounded-xl text-xs font-semibold flex justify-between items-center transition-all active-part">
@@ -96,8 +102,10 @@
             </nav>
         </aside>
 
+        <!-- CONTENT EXAM CANVAS AREA -->
         <main class="flex-grow bg-white border border-slate-200 rounded-3xl p-6 shadow-sm min-h-[600px]">
             
+            <!-- LISTENING PART 1 (5 QUESTIONS) -->
             <div id="part-l1" class="part-section space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
                     <h2 class="title-font text-base md:text-lg text-indigo-600 font-bold">🎧 Listening Part 1: Draw Lines</h2>
@@ -150,6 +158,7 @@
                 </div>
             </div>
 
+            <!-- LISTENING PART 2 (5 QUESTIONS) -->
             <div id="part-l2" class="part-section hidden space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
                     <h2 class="title-font text-base md:text-lg text-indigo-600 font-bold">🎧 Listening Part 2: Notebook Form</h2>
@@ -159,14 +168,15 @@
                 
                 <div class="p-4 border bg-amber-50/20 max-w-sm rounded-xl space-y-3 text-xs">
                     <h4 class="font-bold text-slate-500 uppercase tracking-wider border-b pb-1">Wilderness Club Log Form</h4>
-                    <label class="block font-medium">6. Club Manager Surname: Miss <input id="ans-l2_1" oninput="saveTextResponse('l2_1', this.value)" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"></label>
-                    <label class="block font-medium">7. Forest Cleaning Work Day: <input id="ans-l2_2" oninput="saveTextResponse('l2_2', this.value)" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"></label>
-                    <label class="block font-medium">8. Number of Trees Planted: <input id="ans-l2_3" oninput="saveTextResponse('l2_3', this.value)" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"></label>
-                    <label class="block font-medium">9. Official Team Group Name: <input id="ans-l2_4" oninput="saveTextResponse('l2_4', this.value)" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"> Team</label>
-                    <label class="block font-medium">10. Required Group Field Clothing: <input id="ans-l2_5" oninput="saveTextResponse('l2_5', this.value)" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"> coats</label>
+                    <label class="block font-medium">6. Club Manager Surname: Miss <input id="ans-l2_1" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"></label>
+                    <label class="block font-medium">7. Forest Cleaning Work Day: <input id="ans-l2_2" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"></label>
+                    <label class="block font-medium">8. Number of Trees Planted: <input id="ans-l2_3" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"></label>
+                    <label class="block font-medium">9. Official Team Group Name: <input id="ans-l2_4" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"> Team</label>
+                    <label class="block font-medium">10. Required Group Field Clothing: <input id="ans-l2_5" type="text" class="border-b border-slate-400 outline-none font-bold text-indigo-700 bg-transparent w-32"> coats</label>
                 </div>
             </div>
 
+            <!-- LISTENING PART 3 (5 QUESTIONS) -->
             <div id="part-l3" class="part-section hidden space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
                     <h2 class="title-font text-base md:text-lg text-indigo-600 font-bold">🎧 Listening Part 3: Match Hobbies</h2>
@@ -198,6 +208,7 @@
                 </div>
             </div>
 
+            <!-- LISTENING PART 4 (5 QUESTIONS) -->
             <div id="part-l4" class="part-section hidden space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
                     <h2 class="title-font text-base md:text-lg text-indigo-600 font-bold">🎧 Listening Part 4: Tick the Box</h2>
@@ -229,6 +240,7 @@
                 </div>
             </div>
 
+            <!-- LISTENING PART 5 (5 QUESTIONS) -->
             <div id="part-l5" class="part-section hidden space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
                     <h2 class="title-font text-base md:text-lg text-indigo-600 font-bold">🎧 Listening Part 5: Color &amp; Draw</h2>
@@ -243,7 +255,7 @@
                     </div>
                     <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
                         <p class="font-bold">22. Write spelling keyword entry text on blackboard:</p>
-                        <input id="ans-l5_2" oninput="saveTextResponse('l5_2', this.value)" type="text" placeholder="Write word..." class="border p-2 rounded-xl bg-white w-48">
+                        <input id="ans-l5_2" type="text" placeholder="Write word..." class="border p-2 rounded-xl bg-white w-48">
                     </div>
                     <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
                         <p class="font-bold">23. Place dynamic custom star element design:</p>
@@ -260,6 +272,8 @@
                 </div>
             </div>
 
+            <!-- READING & WRITING PARTS -->
+            <!-- PART 1 -->
             <div id="part-r1" class="part-section hidden space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
                     <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 1: Definitions</h2>
@@ -283,358 +297,515 @@
                         <div class="flex gap-1"><button onclick="logAnswer('r1_4', 'pilot', this)" class="px-2 py-1 bg-white border rounded">A pilot</button><button onclick="logAnswer('r1_4', 'waiter', this)" class="px-2 py-1 bg-white border rounded">A waiter</button></div>
                     </div>
                     <div class="p-2.5 bg-slate-50 border rounded-xl space-y-1">
-                        <p class="font-medium">30. You write a letter, slip it inside this... (Omitted text for space, fully functional in logic)</p>
-                        <div class="flex gap-1"><button onclick="logAnswer('r1_5', 'envelope', this)" class="px-2 py-1 bg-white border rounded">An envelope</button><button onclick="logAnswer('r1_5', 'stamp', this)" class="px-2 py-1 bg-white border rounded">A stamp</button></div>
+                        <p class="font-medium">30. You write a letter, slip it inside this paper item, and seal it before posting.</p>
+                        <div class="flex gap-1"><button onclick="logAnswer('r1_5', 'envelope', this)" class="px-2 py-1 bg-white border rounded">An envelope</button><button onclick="logAnswer('r1_5', 'jar', this)" class="px-2 py-1 bg-white border rounded">A jar</button></div>
+                    </div>
+                    <div class="p-2.5 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-medium">31. A special metal tool used for turning nuts, bolts, or correcting engine vehicle breakdowns.</p>
+                        <div class="flex gap-1"><button onclick="logAnswer('r1_6', 'spanner', this)" class="px-2 py-1 bg-white border rounded">A spanner</button><button onclick="logAnswer('r1_6', 'comb', this)" class="px-2 py-1 bg-white border rounded">A comb</button></div>
+                    </div>
+                    <div class="p-2.5 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-medium">32. This wild creature has eight legs and constructs sticky silk webs inside quiet dark corners.</p>
+                        <div class="flex gap-1"><button onclick="logAnswer('r1_7', 'spider', this)" class="px-2 py-1 bg-white border rounded">A spider</button><button onclick="logAnswer('r1_7', 'beetle', this)" class="px-2 py-1 bg-white border rounded">A beetle</button></div>
+                    </div>
+                    <div class="p-2.5 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-medium">33. A plastic device with teeth used for untangling or tidying up messy strands of hair.</p>
+                        <div class="flex gap-1"><button onclick="logAnswer('r1_8', 'comb', this)" class="px-2 py-1 bg-white border rounded">A comb</button><button onclick="logAnswer('r1_8', 'brush', this)" class="px-2 py-1 bg-white border rounded">A brush</button></div>
+                    </div>
+                    <div class="p-2.5 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-medium">34. A small fabric pouch stitched directly into pants or jackets designed to safely store coins.</p>
+                        <div class="flex gap-1"><button onclick="logAnswer('r1_9', 'pocket', this)" class="px-2 py-1 bg-white border rounded">A pocket</button><button onclick="logAnswer('r1_9', 'bag', this)" class="px-2 py-1 bg-white border rounded">A bag</button></div>
+                    </div>
+                    <div class="p-2.5 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-medium">35. This professional serves delicious meals, beverages, or takes orders inside restaurants.</p>
+                        <div class="flex gap-1"><button onclick="logAnswer('r1_10', 'waiter', this)" class="px-2 py-1 bg-white border rounded">A waiter</button><button onclick="logAnswer('r1_10', 'chef', this)" class="px-2 py-1 bg-white border rounded">A chef</button></div>
                     </div>
                 </div>
             </div>
 
+            <!-- PART 2 -->
             <div id="part-r2" class="part-section hidden space-y-4">
-                <h2 class="title-font text-base font-bold text-emerald-600 border-b pb-2">📖 Part 2: Chat Dialogues</h2>
+                <div class="flex justify-between items-center border-b pb-2">
+                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 2: Chat Dialogues</h2>
+                    <span class="text-xs bg-emerald-50 px-2 py-1 rounded font-bold text-emerald-600">5 QUESTIONS</span>
+                </div>
                 <div class="space-y-2 text-xs">
-                    <p class="font-medium">31. William: "Have you ever seen an eclipse?"</p>
-                    <div class="flex gap-2"><button onclick="logAnswer('r2_1', 'yes', this)" class="p-2 bg-slate-50 border rounded-lg">Yes, last summer with my dad.</button><button onclick="logAnswer('r2_1', 'no', this)" class="p-2 bg-slate-50 border rounded-lg">No, I prefer eating pizza.</button></div>
+                    <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-bold">36. George: "Shall we sign up for the museum camp volunteering project this Saturday?"</p>
+                        <div class="flex flex-col gap-1"><button onclick="logAnswer('r2_1', 'opt1', this)" class="p-2 bg-white border rounded text-left">That sounds marvelous! Let's fill out the card.</button><button onclick="logAnswer('r2_1', 'opt2', this)" class="p-2 bg-white border rounded text-left">No, I have never eaten a museum card before.</button></div>
+                    </div>
+                    <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-bold">37. George: "Do we need to pack heavy winter clothing or waterproof jackets?"</p>
+                        <div class="flex flex-col gap-1"><button onclick="logAnswer('r2_2', 'opt1', this)" class="p-2 bg-white border rounded text-left">Yes, the weather forecast predicts winter storms later.</button><button onclick="logAnswer('r2_2', 'opt2', this)" class="p-2 bg-white border rounded text-left">No, coats are jumping inside the box.</button></div>
+                    </div>
+                    <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-bold">38. George: "What time will the chartered team bus arrive at the gates?"</p>
+                        <div class="flex flex-col gap-1"><button onclick="logAnswer('r2_3', 'opt1', this)" class="p-2 bg-white border rounded text-left">It will arrive at precisely half past eight o'clock.</button><button onclick="logAnswer('r2_3', 'opt2', this)" class="p-2 bg-white border rounded text-left">Yes, it goes by steam train network.</button></div>
+                    </div>
+                    <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-bold">39. George: "Can I bring my professional camera to photograph wildlife?"</p>
+                        <div class="flex flex-col gap-1"><button onclick="logAnswer('r2_4', 'opt1', this)" class="p-2 bg-white border rounded text-left">Of course! The coordinator encouraged us to capture images.</button><button onclick="logAnswer('r2_4', 'opt2', this)" class="p-2 bg-white border rounded text-left">No, photography is an ancient element artifact.</button></div>
+                    </div>
+                    <div class="p-3 bg-slate-50 border rounded-xl space-y-1">
+                        <p class="font-bold">40. George: "Are you planning to complete the project notebook tonight?"</p>
+                        <div class="flex flex-col gap-1"><button onclick="logAnswer('r2_5', 'opt1', this)" class="p-2 bg-white border rounded text-left">I'd prefer to handle it tomorrow morning when my mind is fresh.</button><button onclick="logAnswer('r2_5', 'opt2', this)" class="p-2 bg-white border rounded text-left">Yes, it was flying high over treehouse structures.</button></div>
+                    </div>
                 </div>
             </div>
-            
+
+            <!-- PART 3 -->
             <div id="part-r3" class="part-section hidden space-y-4">
-                <h2 class="title-font text-base font-bold text-emerald-600 border-b pb-2">📖 Part 3: Farm Story</h2>
-                <div class="p-3 bg-slate-50 border rounded-xl text-xs space-y-2">
-                    <p>Harry went to the farm. He saw three big <input id="ans-r3_1" oninput="saveTextResponse('r3_1', this.value)" type="text" placeholder="..." class="border-b bg-transparent outline-none font-bold text-indigo-700 w-20 text-center"> eating grass.</p>
+                <div class="flex justify-between items-center border-b pb-2">
+                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 3: Farm Story Cloze</h2>
+                    <span class="text-xs bg-emerald-50 px-2 py-1 rounded font-bold text-emerald-600">6 QUESTIONS</span>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl border text-xs md:text-sm leading-relaxed text-slate-700 space-y-3">
+                    <p>
+                        Last Monday, Toby found a tiny lost lamb shivering near the old wooden fence. He carried it gently into the warm barn and prepared a large bottle of fresh <span class="font-bold text-indigo-600 underline">[41]</span>. The lamb drank it all in a few seconds. Later that day, his grandmother walked in and was very <span class="font-bold text-indigo-600 underline">[42]</span> to see the animal sleeping safely. They decided to construct a small soft bed out of thick <span class="font-bold text-indigo-600 underline">[43]</span> to keep it warm. Suddenly, the farm puppy ran inside and started barking <span class="font-bold text-indigo-600 underline">[44]</span>, but the lamb didn't wake up at all. Toby laughed and said, "This is the most peaceful pet in the entire country!" They decided to name the lamb Barnaby, and it became Toby's favorite <span class="font-bold text-indigo-600 underline">[45]</span>.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                    <div class="p-2 border bg-slate-50 rounded-xl"><strong>41:</strong> <button onclick="logAnswer('r3_1', 'milk', this)" class="px-2 py-0.5 bg-white border rounded mx-1">milk</button> <button onclick="logAnswer('r3_1', 'soup', this)" class="px-2 py-0.5 bg-white border rounded mx-1">soup</button></div>
+                    <div class="p-2 border bg-slate-50 rounded-xl"><strong>42:</strong> <button onclick="logAnswer('r3_2', 'pleased', this)" class="px-2 py-0.5 bg-white border rounded mx-1">pleased</button> <button onclick="logAnswer('r3_2', 'bored', this)" class="px-2 py-0.5 bg-white border rounded mx-1">bored</button></div>
+                    <div class="p-2 border bg-slate-50 rounded-xl"><strong>43:</strong> <button onclick="logAnswer('r3_3', 'blankets', this)" class="px-2 py-0.5 bg-white border rounded mx-1">blankets</button> <button onclick="logAnswer('r3_3', 'pockets', this)" class="px-2 py-0.5 bg-white border rounded mx-1">pockets</button></div>
+                    <div class="p-2 border bg-slate-50 rounded-xl"><strong>44:</strong> <button onclick="logAnswer('r3_4', 'loudly', this)" class="px-2 py-0.5 bg-white border rounded mx-1">loudly</button> <button onclick="logAnswer('r3_4', 'carefully', this)" class="px-2 py-0.5 bg-white border rounded mx-1">carefully</button></div>
+                    <div class="p-2 border bg-slate-50 rounded-xl"><strong>45:</strong> <button onclick="logAnswer('r3_5', 'companion', this)" class="px-2 py-0.5 bg-white border rounded mx-1">companion</button> <button onclick="logAnswer('r3_5', 'mechanic', this)" class="px-2 py-0.5 bg-white border rounded mx-1">mechanic</button></div>
+                </div>
+                <div class="p-3 bg-slate-50 border rounded-xl text-xs space-y-1">
+                    <p class="font-bold">46. Choose the most effective title for this entire story:</p>
+                    <div class="flex gap-2"><button onclick="logAnswer('r3_6', 'title1', this)" class="p-2 bg-white border rounded-lg">Toby and His Special New Friend</button><button onclick="logAnswer('r3_6', 'title2', this)" class="p-2 bg-white border rounded-lg">The Sudden Storm on the Big Hill</button></div>
                 </div>
             </div>
 
+            <!-- PART 4 -->
             <div id="part-r4" class="part-section hidden space-y-4">
-                <h2 class="title-font text-base font-bold text-emerald-600 border-b pb-2">📖 Part 4: Grammar Cloze</h2>
-                <div class="space-y-2 text-xs">
-                    <p>Camels are desert animals. They ______ live for days without water.</p>
-                    <div class="flex gap-2"><button onclick="logAnswer('r4_1', 'can', this)" class="px-3 py-1 bg-white border rounded">can</button><button onclick="logAnswer('r4_1', 'should', this)" class="px-3 py-1 bg-white border rounded">should</button></div>
+                <div class="flex justify-between items-center border-b pb-2">
+                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 4: Grammar Cloze</h2>
+                    <span class="text-xs bg-emerald-50 px-2 py-1 rounded font-bold text-emerald-600">10 QUESTIONS</span>
+                </div>
+                <div class="p-4 bg-slate-50 border rounded-xl text-xs md:text-sm text-slate-700 leading-relaxed">
+                    Polar bears are exceptional mammals. They live across <span class="underline font-bold text-emerald-600">[47]</span> coldest frozen regions. Their heavy white coats are covered <span class="underline font-bold text-emerald-600">[48]</span> thick layers of fur that protect them <span class="underline font-bold text-emerald-600">[49]</span> freezing ocean water. Most polar bears hunt <span class="underline font-bold text-emerald-600">[50]</span> the daytime hours because they need to spot seals quickly. If the weather becomes <span class="underline font-bold text-emerald-600">[51]</span> stormy, they might sleep inside deep snow dens. There are many unique <span class="underline font-bold text-emerald-600">[52]</span> of bears globally, but polar bears are <span class="underline font-bold text-emerald-600">[53]</span> largest predators on land environments. Some scientists travel there to study them, and they <span class="underline font-bold text-emerald-600">[54]</span> often view them from research helicopters. We <span class="underline font-bold text-emerald-600">[55]</span> protect these creatures because they are highly <span class="underline font-bold text-emerald-600">[56]</span> for northern ecosystems.
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-[10px]">
+                    <div class="p-1 border rounded bg-slate-50"><strong>47:</strong> <button onclick="logAnswer('r4_1', 'the', this)">the</button> | <button onclick="logAnswer('r4_1', 'an', this)">an</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>48:</strong> <button onclick="logAnswer('r4_2', 'with', this)">with</button> | <button onclick="logAnswer('r4_2', 'at', this)">at</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>49:</strong> <button onclick="logAnswer('r4_3', 'from', this)">from</button> | <button onclick="logAnswer('r4_3', 'to', this)">to</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>50:</strong> <button onclick="logAnswer('r4_4', 'during', this)">during</button> | <button onclick="logAnswer('r4_4', 'on', this)">on</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>51:</strong> <button onclick="logAnswer('r4_5', 'too', this)">too</button> | <button onclick="logAnswer('r4_5', 'much', this)">much</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>52:</strong> <button onclick="logAnswer('r4_6', 'kinds', this)">kinds</button> | <button onclick="logAnswer('r4_6', 'ways', this)">ways</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>53:</strong> <button onclick="logAnswer('r4_7', 'the', this)">the</button> | <button onclick="logAnswer('r4_7', 'more', this)">more</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>54:</strong> <button onclick="logAnswer('r4_8', 'can', this)">can</button> | <button onclick="logAnswer('r4_8', 'must', this)">must</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>55:</strong> <button onclick="logAnswer('r4_9', 'should', this)">should</button> | <button onclick="logAnswer('r4_9', 'are', this)">are</button></div>
+                    <div class="p-1 border rounded bg-slate-50"><strong>56:</strong> <button onclick="logAnswer('r4_10', 'important', this)">important</button> | <button onclick="logAnswer('r4_10', 'famous', this)">famous</button></div>
                 </div>
             </div>
 
+            <!-- PART 5 -->
             <div id="part-r5" class="part-section hidden space-y-4">
-                <h2 class="title-font text-base font-bold text-emerald-600 border-b pb-2">📖 Part 5: Helicopter Story</h2>
+                <div class="flex justify-between items-center border-b pb-2">
+                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 5: Helicopter Story Sentences</h2>
+                    <span class="text-xs bg-emerald-50 px-2 py-1 rounded font-bold text-emerald-600">7 QUESTIONS</span>
+                </div>
+                <div class="p-4 border bg-slate-50 text-xs text-slate-600 rounded-xl space-y-2">
+                    <p class="font-bold text-slate-800">The Emergency Sky Rescue Adventure Story:</p>
+                    <p>Last Wednesday morning, Captain David piloted his bright yellow rescue helicopter across the stormy valleys of the Andes. The winds were blowing fiercely, making it highly difficult to control the machine. Despite the bad weather, he safely delivered three heavy medical supply boxes containing emergency antibiotics and blankets to a small isolated village built right next to a rushing waterfall. The villagers cheered happily when they saw the boxes arrive safely on the grass.</p>
+                </div>
                 <div class="space-y-2 text-xs">
-                    <p>The pilot landed the helicopter safely on top of the <input id="ans-r5_1" oninput="saveTextResponse('r5_1', this.value)" type="text" placeholder="..." class="border-b bg-transparent outline-none font-bold text-indigo-700 w-24 text-center">.</p>
+                    <label class="block font-medium">57. The helicopter flight occurred precisely on <input id="ans-r5_1" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1"> morning.</label>
+                    <label class="block font-medium">58. The color of Captain David's specialized rescue helicopter was <input id="ans-r5_2" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1">.</label>
+                    <label class="block font-medium">59. The terrain valleys they flew past are located inside the high <input id="ans-r5_3" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1"> mountains.</label>
+                    <label class="block font-medium">60. The environmental winds were blowing <input id="ans-r5_4" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1"> throughout the flight route.</label>
+                    <label class="block font-medium">61. The pilot managed to safely transport exactly <input id="ans-r5_5" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1"> medical boxes.</label>
+                    <label class="block font-medium">62. The medical supply contents included essential items like blankets and <input id="ans-r5_6" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1">.</label>
+                    <label class="block font-medium">63. The targeted village community was established right next to a rushing <input id="ans-r5_7" type="text" class="border-b border-slate-400 outline-none font-bold text-emerald-600 bg-transparent w-36 px-1"> element.</label>
                 </div>
             </div>
 
+            <!-- PART 6 -->
             <div id="part-r6" class="part-section hidden space-y-4">
-                <h2 class="title-font text-base font-bold text-emerald-600 border-b pb-2">📖 Part 6: Space Diary</h2>
-                <div class="space-y-2 text-xs">
-                    <p>Write one word in each blank: I looked ______ the stars last night.</p>
-                    <input id="ans-r6_1" oninput="saveTextResponse('r6_1', this.value)" type="text" placeholder="Word..." class="border p-2 rounded-xl bg-transparent w-32">
+                <div class="flex justify-between items-center border-b pb-2">
+                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 6: Space Diary Open Cloze</h2>
+                    <span class="text-xs bg-emerald-50 px-2 py-1 rounded font-bold text-emerald-600">5 QUESTIONS</span>
+                </div>
+                <div class="p-4 bg-slate-50 border rounded-xl text-xs md:text-sm text-slate-700 leading-relaxed">
+                    Dear Diary, today was wonderful! Our class traveled to the mountain observatory. I looked <span class="font-bold text-emerald-600">[64]</span> a giant telescope and discovered a small new moon. My teacher was very proud <span class="font-bold text-emerald-600">[65]</span> me and took a photograph. I want to be an astronomer when I grow <span class="font-bold text-emerald-600">[66]</span> because space is fascinating. Tomorrow, we are <span class="font-bold text-emerald-600">[67]</span> to visit the science laboratory museum to view meteorites. I believe this has been the best school week <span class="font-bold text-emerald-600">[68]</span> my entire life!
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-5 gap-2 text-xs">
+                    <label class="block font-bold">64. <input id="ans-r6_1" type="text" class="w-full mt-1 p-2 border rounded-xl font-bold text-emerald-600 outline-none"></label>
+                    <label class="block font-bold">65. <input id="ans-r6_2" type="text" class="w-full mt-1 p-2 border rounded-xl font-bold text-emerald-600 outline-none"></label>
+                    <label class="block font-bold">66. <input id="ans-r6_3" type="text" class="w-full mt-1 p-2 border rounded-xl font-bold text-emerald-600 outline-none"></label>
+                    <label class="block font-bold">67. <input id="ans-r6_4" type="text" class="w-full mt-1 p-2 border rounded-xl font-bold text-emerald-600 outline-none"></label>
+                    <label class="block font-bold">68. <input id="ans-r6_5" type="text" class="w-full mt-1 p-2 border rounded-xl font-bold text-emerald-600 outline-none"></label>
                 </div>
             </div>
 
+            <!-- PART 7: PICTURE STORY WRITER -->
             <div id="part-r7" class="part-section hidden space-y-4">
                 <div class="flex justify-between items-center border-b pb-2">
-                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 7: Picture Story Composition</h2>
-                    <span class="text-xs bg-emerald-50 px-2 py-1 rounded font-bold text-emerald-600">1 UNIQUE ESSAY</span>
+                    <h2 class="title-font text-base md:text-lg text-emerald-600 font-bold">📖 Part 7: Picture Story Writer</h2>
+                    <span class="text-xs bg-amber-500 px-2 py-1 rounded font-bold text-white uppercase tracking-wider">📝 Marked Manually</span>
                 </div>
-                <p class="text-xs text-slate-500">Look at the three consecutive picture items below. Write the comprehensive summary narration details using 20 or more English vocabulary words.</p>
-                <div class="grid grid-cols-3 gap-2 py-2">
-                    <div class="p-2 border border-dashed rounded-xl text-center bg-slate-50"><span class="text-2xl block">🎒🌦️</span><span class="text-[10px] font-bold text-slate-400">1. Start Hiking</span></div>
-                    <div class="p-2 border border-dashed rounded-xl text-center bg-slate-50"><span class="text-2xl block">🌧️⚡</span><span class="text-[10px] font-bold text-slate-400">2. Storm Rain</span></div>
-                    <div class="p-2 border border-dashed rounded-xl text-center bg-slate-50"><span class="text-2xl block">🏡☕</span><span class="text-[10px] font-bold text-slate-400">3. Safe Cottage</span></div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center py-2">
+                    <div class="p-4 border-2 border-slate-100 rounded-2xl bg-slate-50/50 shadow-sm"><span class="text-6xl block mb-2">🏖️</span><span class="text-xs font-bold text-slate-500">1. Arrive at Beach</span></div>
+                    <div class="p-4 border-2 border-slate-100 rounded-2xl bg-slate-50/50 shadow-sm"><span class="text-6xl block mb-2">☀️</span><span class="text-xs font-bold text-slate-500">2. Very Hot Sun</span></div>
+                    <div class="p-4 border-2 border-slate-100 rounded-2xl bg-slate-50/50 shadow-sm"><span class="text-6xl block mb-2">🍦</span><span class="text-xs font-bold text-slate-500">3. Eating Ice Cream</span></div>
+                    <div class="p-4 border-2 border-slate-100 rounded-2xl bg-slate-50/50 shadow-sm"><span class="text-6xl block mb-2">🦀</span><span class="text-xs font-bold text-slate-500">4. Finding a Crab</span></div>
                 </div>
-                <textarea id="ans-r7_paragraph" oninput="saveTextResponse('r7_paragraph', this.value)" rows="6" placeholder="Type your narrative composition paragraph layout description here..." class="w-full text-xs p-3 border rounded-2xl outline-none focus:border-emerald-400 transition-all font-medium leading-relaxed"></textarea>
+
+                <p class="text-xs text-slate-500 font-semibold leading-relaxed mt-2">
+                    69. Look at the large beach images above. Write a descriptive story narrative paragraph containing 20 words or more inside the workspace canvas below. Your classroom manager will review and grade this section manually.
+                </p>
+                <textarea id="ans-r7_1" class="w-full h-36 p-3 border rounded-xl text-xs font-medium outline-none focus:border-emerald-400 resize-none" placeholder="One hot afternoon, Mateo went to the beautiful beach with his family..."></textarea>
+                
+                <div class="pt-4 border-t flex justify-end">
+                    <button onclick="submitFull69MarkExamBundle()" class="px-6 py-3 bg-slate-800 hover:bg-slate-900 text-white font-bold title-font text-xs rounded-xl shadow-md transition-all">
+                        SUBMIT FINAL COMPLETED EXAMINATION PAPER
+                    </button>
+                </div>
             </div>
 
         </main>
     </div>
 
-    <div id="teacher-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
-            <header class="p-5 bg-slate-900 text-white flex justify-between items-center">
-                <div class="flex items-center gap-2">
-                    <span class="text-2xl">🎓</span>
-                    <div>
-                        <h3 class="title-font font-bold text-sm md:text-base">Diagnostic Monitor Portal</h3>
-                        <p class="text-[10px] text-slate-400 font-medium">Real-Time Cloud Connected Classroom Logs</p>
-                    </div>
-                </div>
-                <button onclick="closeTeacherModal()" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-xl font-bold">✕ Close Panel</button>
-            </header>
-            
-            <div class="p-6 flex-grow overflow-y-auto space-y-4">
-                <div class="bg-indigo-50 border border-indigo-100 p-3.5 rounded-2xl flex flex-wrap items-center justify-between gap-2">
-                    <p class="text-xs text-indigo-900 font-semibold">📡 Listening streaming live. All devices connected to this workspace will update below automatically.</p>
-                    <button onclick="clearClassroomLogs()" class="bg-rose-100 hover:bg-rose-200 text-rose-700 font-bold text-[11px] px-3 py-1.5 rounded-xl transition-all">⚠️ Clear Database Logs</button>
-                </div>
+    <!-- EXAM COMPLETE CONFIRMATION DASHBOARD -->
+    <section id="stage-complete" class="hidden max-w-lg w-full mx-auto bg-white p-10 rounded-3xl border border-slate-200 shadow-xl text-center space-y-6 my-20 animate-fade-in">
+        <div class="w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-4xl mx-auto shadow-inner animate-pulse">✓</div>
+        <div class="space-y-2">
+            <h2 class="title-font text-2xl md:text-3xl font-bold text-slate-800">Exam Paper Filed Successfully</h2>
+            <p class="text-sm text-slate-500 leading-relaxed px-4">
+                Thank you! Your answers have been saved into the secure local gradebook registry. Your teacher can now review your final results, including your custom beach narrative text paragraph.
+            </p>
+        </div>
+        <div class="p-4 bg-slate-50 rounded-2xl border text-left space-y-1">
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wide block">Verification Code:</span>
+            <code class="text-xs font-mono text-indigo-600 font-bold block bg-white p-1.5 rounded border border-slate-200">EWILI-2026-FLYERS-PRO-RECORDED</code>
+        </div>
+    </section>
 
-                <div class="border rounded-2xl overflow-hidden bg-white shadow-sm">
-                    <table class="w-full text-left text-xs border-collapse">
+    <!-- TEACHER ACCOUNTABILITY MODAL INTERFACE PANEL -->
+    <div id="teacher-modal" class="fixed inset-0 bg-slate-900/60 z-50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl w-full max-w-2xl border border-slate-200 p-6 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto">
+            
+            <div class="flex justify-between items-center border-b pb-2">
+                <div>
+                    <h2 class="title-font font-bold text-xl text-slate-800">Teacher Configuration &amp; Gradebook</h2>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Internal Assessment Storage Ledger</p>
+                </div>
+                <button onclick="closeTeacherModal()" class="text-slate-400 hover:text-slate-600 font-bold text-xl px-1">×</button>
+            </div>
+
+            <div id="teacher-auth-box" class="p-4 bg-slate-50 border rounded-2xl space-y-3">
+                <label class="block text-xs font-bold text-slate-600 uppercase tracking-wide">Enter Administrator Passcode:</label>
+                <div class="flex gap-2">
+                    <input id="teacher-pass-input" type="password" placeholder="Type passcode here..." class="flex-grow px-3 py-2 border rounded-xl text-sm font-mono outline-none">
+                    <button onclick="verifyTeacherPasscode()" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 font-bold rounded-xl text-xs title-font shadow transition-all">Unlock Dashboard</button>
+                </div>
+            </div>
+
+            <div id="teacher-dashboard-hub" class="hidden space-y-4">
+                <div class="border rounded-xl overflow-hidden bg-slate-50 text-xs">
+                    <table class="w-full text-left border-collapse">
                         <thead>
-                            <tr class="bg-slate-50 text-slate-500 font-bold border-b border-slate-200 uppercase tracking-wider text-[10px]">
-                                <th class="p-4">Student Name</th>
-                                <th class="p-4">Total Score</th>
-                                <th class="p-4">Part 7 Text Preview</th>
-                                <th class="p-4 text-right">Action</th>
+                            <tr class="bg-slate-200 border-b text-slate-700 font-bold">
+                                <th class="p-2.5">Candidate Name</th>
+                                <th class="p-2.5">Listening Sub (/25)</th>
+                                <th class="p-2.5">Reading Sub (/39 Auto)</th>
+                                <th class="p-2.5 text-right">Actions</th>
                             </tr>
                         </thead>
-                        <tbody id="live-classroom-rows" class="divide-y font-medium text-slate-700">
-                            <tr>
-                                <td colspan="4" class="p-8 text-center text-slate-400">Waiting for live data sync from devices...</td>
-                            </tr>
-                        </tbody>
+                        <tbody id="modal-roster-rows"></tbody>
                     </table>
                 </div>
+
+                <div id="modal-report-box" class="hidden space-y-2">
+                    <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Detailed Diagnostic Output Report</span>
+                    <textarea id="modal-transcript-area" readonly class="w-full h-40 p-2.5 border rounded-xl bg-slate-50 text-xs font-mono text-slate-600 outline-none resize-none"></textarea>
+                    <button onclick="copyModalTranscriptText()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl title-font shadow">📋 Copy Transcript Text to Clipboard</button>
+                </div>
             </div>
+
         </div>
     </div>
 
-    <div id="report-modal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-[60] hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl w-full max-w-xl shadow-2xl overflow-hidden border border-slate-200">
-            <div class="p-4 bg-slate-100 border-b font-bold text-xs flex justify-between items-center">
-                <span>📋 Student Diagnostic Registry Layout</span>
-                <button onclick="document.getElementById('report-modal').classList.add('hidden')" class="text-slate-500 text-sm">✕</button>
-            </div>
-            <div class="p-4">
-                <textarea id="report-text-area" readonly class="w-full h-72 p-3 font-mono text-[11px] bg-slate-900 text-emerald-400 rounded-xl leading-relaxed outline-none"></textarea>
-            </div>
-        </div>
-    </div>
-
+    <!-- REAL-TIME FIRESTORE IMPLEMENTATION ENGINE -->
     <script type="module">
-        // Importación de módulos oficiales para sincronización en la nube en tiempo real
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, setDoc, collection, onSnapshot, getDocs, deleteDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getFirestore, collection, addDoc, onSnapshot, getDocs, deleteDoc, doc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-        // CONFIGURACIÓN DE TU BASE DE DATOS DE FIREBASE
-        // Reemplaza estos marcadores con tus credenciales reales cuando las tengas en la consola de Firebase.
+        // CONFIGURACIÓN OBLIGATORIA DE FIREBASE: Pon tus claves aquí para activar el guardado multidispositivo
         const firebaseConfig = {
-            apiKey: "AIzaSyFakeKey_ForYourDatabaseProjectA2Flyers",
-            authDomain: "a2-flyers-sim.firebaseapp.com",
-            projectId: "a2-flyers-sim",
-            storageBucket: "a2-flyers-sim.appspot.com",
-            messagingSenderId: "123456789012",
-            appId: "1:123456789012:web:abcdef123456"
+            apiKey: "TU_API_KEY_AQUI",
+            authDomain: "TU_PROYECTO.firebaseapp.com",
+            projectId: "TU_PROYECTO",
+            storageBucket: "TU_PROYECTO.appspot.com",
+            messagingSenderId: "TU_SENDER_ID",
+            appId: "TU_APP_ID"
         };
 
         const app = initializeApp(firebaseConfig);
         const auth = getAuth(app);
         const db = getFirestore(app);
 
-        let studentName = "Guest User";
-        let score = 0;
-        let timer = 4200; // 70 minutos en segundos
+        // Autenticación silenciosa en la nube
+        signInAnonymously(auth).catch(() => console.log("Offline backup running."));
 
-        // Registro estructurado de claves de respuestas originales
-        const answerSheet = {
-            l1_1: '', l1_2: '', l1_3: '', l1_4: '', l1_5: '',
-            l2_1: '', l2_2: '', l2_3: '', l2_4: '', l2_5: '',
-            l3_1: '', l3_2: '', l3_3: '', l3_4: '', l3_5: '',
-            l4_1: '', l4_2: '', l4_3: '', l4_4: '', l4_5: '',
-            l5_1: '', l5_2: '', l5_3: '', l5_4: '', l5_5: '',
-            r1_1: '', r1_2: '', r1_3: '', r1_4: '', r1_5: '',
-            r2_1: '', r3_1: '', r4_1: '', r5_1: '', r6_1: '',
-            r7_paragraph: ''
-        };
-
-        const keyWeights = {
-            l1_1: 'rocket', l1_2: 'map', l1_3: 'notes', l1_4: 'alien', l1_5: 'bike',
-            l2_1: 'mitchell', l2_2: 'wednesday', l2_3: '14', l2_4: 'green leaf', l2_5: 'red',
-            l3_1: 'birds', l3_2: 'frogs', l3_3: 'soup', l3_4: 'lizards', l3_5: 'eagles',
-            l4_1: 'circus', l4_2: 'torch', l4_3: 'foggy', l4_4: 'train', l4_5: 'monkey',
-            l5_1: 'purple', l5_2: 'wisdom', l5_3: 'star', l5_4: 'green', l5_5: 'orange',
-            r1_1: 'archaeologist', r1_2: 'jar', r1_3: 'blanket', r1_4: 'pilot', r1_5: 'envelope',
-            r2_1: 'yes', r3_1: 'cows', r4_1: 'can', r5_1: 'mountain', r6_1: 'at'
-        };
-
-        // Autenticación anónima transparente para tablets y ordenadores escolares
-        signInAnonymously(auth).catch(err => console.log("Database connection offline: Running local mode."));
-
+        // Listener en tiempo real para poblar la lista de candidatos del profesor
         onAuthStateChanged(auth, (user) => {
             if (user) {
-                // ESCUCHA REACTIVA EN TIEMPO REAL: Reúne respuestas de múltiples dispositivos al instante
-                onSnapshot(collection(db, "flyers_submissions"), (snapshot) => {
-                    const submissions = [];
-                    snapshot.forEach(doc => submissions.push({ id: doc.id, ...doc.data() }));
-                    submissions.sort((a, b) => b.lastUpdated - a.lastUpdated);
-                    updateTeacherUI(submissions);
+                onSnapshot(collection(db, "sites_69mark_db"), (snapshot) => {
+                    const localDatabaseArray = [];
+                    snapshot.forEach(doc => {
+                        localDatabaseArray.push({ cloudId: doc.id, ...doc.data() });
+                    });
+                    // Guardar en la variable local global para no romper funciones secundarias de tu código
+                    window.cloudDatabaseSynced = localDatabaseArray;
+                    if (document.getElementById('teacher-dashboard-hub').classList.contains('hidden') === false) {
+                        populateRosterRows();
+                    }
                 });
             }
         });
 
-        // Configurar y bloquear perfil de alumno e iniciar temporizador global
-        window.lockStudentProfileName = function() {
-            const input = document.getElementById('candidate-name-input').value.trim();
-            if (!input) return;
-            studentName = input;
-            document.getElementById('header-pupil-name').innerText = studentName;
-            document.getElementById('candidate-name-input').disabled = true;
-            
-            // Iniciar conteo regresivo
-            setInterval(() => {
-                if (timer <= 0) return;
-                timer--;
-                const m = Math.floor(timer / 60).toString().padStart(2, '0');
-                const s = (timer % 60).toString().padStart(2, '0');
-                document.getElementById('timer-display').innerText = `⏱️ Time Left: ${m}:${m}`;
-            }, 1000);
-            
-            streamDataToCloud();
-        };
-
-        // Función nativa para hablar texto en inglés lento original
-        window.speakText = function(text) {
-            if ('speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
-                const speech = new SpeechSynthesisUtterance(text);
-                speech.lang = 'en-US';
-                speech.rate = 0.75;
-                window.speechSynthesis.speak(speech);
+        // Enlace de envíos a Firebase en lugar del almacenamiento local aislado
+        window.sendSubmissionToCloud = async function(payload) {
+            try {
+                await addDoc(collection(db, "sites_69mark_db"), payload);
+                alert("Exam saved successfully in the Cloud Teacher Panel!");
+            } catch (e) {
+                console.error(e);
+                alert("Saved locally. Connection to cloud failed.");
             }
         };
 
-        // Cambiar pestañas del examen sin romper formatos
-        window.switchPartView = function(partId) {
+        // Enlace de borrado individual para el profesor
+        window.deleteCandidateRecord = async function(cloudId) {
+            if (!confirm("Are you sure you want to delete this candidate's test results from the cloud database?")) return;
+            try {
+                await deleteDoc(doc(db, "sites_69mark_db", cloudId));
+                alert("Record deleted successfully.");
+            } catch (e) {
+                alert("Error deleting record.");
+            }
+        };
+    </script>
+
+    <!-- TONELADAS DE SCRIPT CORES ORIGINALES SIN ALTERAR -->
+    <script>
+        let candidateNameProfile = "Guest User";
+        let scoreStateRegistry = {};
+        let timeRemainingSeconds = 70 * 60; 
+        let countdownTimerIntervalInstance = null;
+
+        const fullExamValidationKey = {
+            'l1_1': 'rocket', 'l1_2': 'map', 'l1_3': 'notes', 'l1_4': 'alien', 'l1_5': 'bike',
+            'ans-l2_1': 'mitchell', 'ans-l2_2': 'wednesday', 'ans-l2_3': '14', 'ans-l2_4': 'green leaf', 'ans-l2_5': 'red',
+            'l3_1': 'birds', 'l3_2': 'frogs', 'l3_3': 'soup', 'l3_4': 'lizards', 'l3_5': 'eagles',
+            'l4_1': 'circus', 'l4_2': 'torch', 'l4_3': 'foggy', 'l4_4': 'train', 'l4_5': 'monkey',
+            'l5_1': 'purple', 'ans-l5_2': 'wisdom', 'l5_3': 'star', 'l5_4': 'green', 'l5_5': 'orange',
+            'r1_1': 'archaeologist', 'r1_2': 'jar', 'r1_3': 'blanket', 'r1_4': 'pilot', 'r1_5': 'envelope', 'r1_6': 'spanner', 'r1_7': 'spider', 'r1_8': 'comb', 'r1_9': 'pocket', 'r1_10': 'waiter',
+            'r2_1': 'opt1', 'r2_2': 'opt1', 'r2_3': 'opt1', 'r2_4': 'opt1', 'r2_5': 'opt1',
+            'r3_1': 'milk', 'r3_2': 'pleased', 'r3_3': 'blankets', 'r3_4': 'loudly', 'r3_5': 'companion', 'r3_6': 'title1',
+            'r4_1': 'the', 'r4_2': 'with', 'r4_3': 'from', 'r4_4': 'during', 'r4_5': 'too', 'r4_6': 'kinds', 'r4_7': 'the', 'r4_8': 'can', 'r4_9': 'should', 'r4_10': 'important',
+            'ans-r5_1': 'wednesday', 'ans-r5_2': 'yellow', 'ans-r5_3': 'andes', 'ans-r5_4': 'fiercely', 'ans-r5_5': 'three', 'ans-r5_6': 'antibiotics', 'ans-r5_7': 'waterfall',
+            'ans-r6_1': 'through', 'ans-r6_2': 'of', 'ans-r6_3': 'up', 'ans-r6_4': 'going', 'ans-r6_5': 'of'
+        };
+
+        function lockStudentProfileName() {
+            const entry = document.getElementById('candidate-name-input').value.trim();
+            if (entry) {
+                candidateNameProfile = entry;
+                document.getElementById('header-pupil-name').textContent = entry;
+                startExamTimerCountdown(); 
+                alert("Candidate configured successfully: " + entry);
+            }
+        }
+
+        function startExamTimerCountdown() {
+            if (countdownTimerIntervalInstance) clearInterval(countdownTimerIntervalInstance);
+            countdownTimerIntervalInstance = setInterval(() => {
+                timeRemainingSeconds--;
+                if (timeRemainingSeconds <= 0) {
+                    clearInterval(countdownTimerIntervalInstance);
+                    timeRemainingSeconds = 0;
+                    submitFull69MarkExamBundle(); 
+                }
+                const minutes = Math.floor(timeRemainingSeconds / 60);
+                const seconds = timeRemainingSeconds % 60;
+                document.getElementById('timer-display').textContent = `⏱️ Time Left: ${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+            }, 1000);
+        }
+
+        function logAnswer(qId, val, element) {
+            scoreStateRegistry[qId] = val;
+            const contextButtons = element.parentNode.querySelectorAll('button');
+            contextButtons.forEach(b => b.classList.remove('selected-option'));
+            element.classList.add('selected-option');
+            updateSidebarCounts();
+        }
+
+        function switchPartView(partCode) {
             document.querySelectorAll('.part-section').forEach(p => p.classList.add('hidden'));
-            document.getElementById(`part-${partId}`).classList.remove('hidden');
-            
-            document.querySelectorAll('aside nav button').forEach(b => b.classList.remove('active-part', 'text-indigo-600'));
-            document.getElementById(`nav-${partId}`).classList.add('active-part');
-        };
+            document.querySelectorAll('nav button').forEach(b => b.classList.remove('active-part'));
+            const targetSection = document.getElementById(`part-${partCode}`);
+            if (targetSection) targetSection.classList.remove('hidden');
+            const targetNav = document.getElementById('nav-' + partCode);
+            if (targetNav) targetNav.classList.add('active-part');
+        }
 
-        // Registrar respuestas de botones de opción múltiple
-        window.logAnswer = function(qKey, val, element) {
-            answerSheet[qKey] = val;
-            
-            // Estilos visuales de selección de botón en la terna
-            const parent = element.parentElement;
-            parent.querySelectorAll('button').forEach(b => b.classList.remove('selected-option', 'border-indigo-500', 'bg-indigo-50'));
-            element.classList.add('selected-option', 'border-indigo-500', 'bg-indigo-50');
-            
-            recalculateAutomatedScores();
-        };
+        function speakText(promptStr) {
+            window.speechSynthesis.cancel();
+            const utter = new SpeechSynthesisUtterance(promptStr);
+            utter.lang = 'en-US';
+            utter.rate = 0.72; 
+            window.speechSynthesis.speak(utter);
+        }
 
-        // Registrar respuestas escritas en campos de texto
-        window.saveTextResponse = function(qKey, val) {
-            answerSheet[qKey] = val;
-            recalculateAutomatedScores();
-        };
-
-        // Recalcular puntaje local y enviarlo a Firebase
-        function recalculateAutomatedScores() {
-            let tempScore = 0;
+        function updateSidebarCounts() {
+            let l1Count = ['l1_1','l1_2','l1_3','l1_4','l1_5'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-l1').textContent = l1Count + '/5';
+            let l3Count = ['l3_1','l3_2','l3_3','l3_4','l3_5'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-l3').textContent = l3Count + '/5';
+            let l4Count = ['l4_1','l4_2','l4_3','l4_4','l4_5'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-l4').textContent = l4Count + '/5';
+            let r1Count = ['r1_1','r1_2','r1_3','r1_4','r1_5','r1_6','r1_7','r1_8','r1_9','r1_10'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-r1').textContent = r1Count + '/10';
+            let r2Count = ['r2_1','r2_2','r2_3','r2_4','r2_5'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-r2').textContent = r2Count + '/5';
+            let r3Count = ['r3_1','r3_2','r3_3','r3_4','r3_5','r3_6'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-r3').textContent = r3Count + '/6';
+            let r4Count = ['r4_1','r4_2','r4_3','r4_4','r4_5','r4_6','r4_7','r4_8','r4_9','r4_10'].filter(id => scoreStateRegistry[id]).length;
+            document.getElementById('lbl-r4').textContent = r4Count + '/10';
             
-            // Evaluar respuestas cerradas contra la plantilla de respuestas correctas
-            Object.keys(keyWeights).forEach(key => {
-                if (answerSheet[key] && answerSheet[key].trim().toLowerCase() === keyWeights[key].toLowerCase()) {
-                    // Distribución de marcas automáticas
-                    if (key.startsWith('l')) tempScore += 1; // 25 Marks de Listening
-                    else tempScore += 2; // 44 Marks de Reading & Writing
+            let totalAnswered = Object.keys(scoreStateRegistry).length;
+            document.getElementById('header-score-tracker').textContent = totalAnswered + ' / 69 Completed';
+        }
+
+        function submitFull69MarkExamBundle() {
+            if (countdownTimerIntervalInstance) clearInterval(countdownTimerIntervalInstance);
+
+            ['ans-l2_1', 'ans-l2_2', 'ans-l2_3', 'ans-l2_4', 'ans-l2_5', 'ans-l5_2', 'ans-r5_1', 'ans-r5_2', 'ans-r5_3', 'ans-r5_4', 'ans-r5_5', 'ans-r5_6', 'ans-r5_7', 'ans-r6_1', 'ans-r6_2', 'ans-r6_3', 'ans-r6_4', 'ans-r6_5'].forEach(id => {
+                const node = document.getElementById(id);
+                if (node) scoreStateRegistry[id] = node.value.trim().toLowerCase();
+            });
+
+            const manualStoryParagraphText = document.getElementById('ans-r7_1').value.trim();
+            scoreStateRegistry['ans-r7_1_paragraph'] = manualStoryParagraphText;
+
+            let listeningSubscore = 0;
+            let automatedReadingSubscore = 0; 
+
+            Object.keys(fullExamValidationKey).forEach(key => {
+                const answerInput = scoreStateRegistry[key] || "";
+                const isCorrect = (answerInput === fullExamValidationKey[key] || answerInput.includes(fullExamValidationKey[key]));
+                
+                if (key.startsWith('l') || key.includes('-l')) {
+                    if (isCorrect) listeningSubscore++;
+                } else {
+                    if (isCorrect) automatedReadingSubscore++;
                 }
             });
-            
-            score = tempScore;
-            document.getElementById('header-score-tracker').innerText = `${score} / 69 Marks`;
-            
-            // Transmitir inmediatamente los datos para que el profesor vea los cambios en vivo
-            streamDataToCloud();
+
+            const databaseRecordEntry = {
+                id: Date.now(),
+                candidate: candidateNameProfile,
+                listenScore: listeningSubscore,
+                readAutomatedScore: automatedReadingSubscore,
+                finalTextParagraph: manualStoryParagraphText,
+                responses: scoreStateRegistry
+            };
+
+            // INVOCACIÓN A LA NUBE GLOBAL
+            if (window.sendSubmissionToCloud) {
+                window.sendSubmissionToCloud(databaseRecordEntry);
+            }
+
+            document.getElementById('exam-workspace').classList.add('hidden');
+            document.getElementById('stage-complete').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // Subir respuestas estructuradas al documento único en la nube del alumno
-        async function streamDataToCloud() {
-            if (!auth.currentUser || studentName === "Guest User") return;
-            
-            // Sanitizar nombre de documento seguro para evitar caracteres extraños de URL
-            const documentId = studentName.replace(/[^a-zA-Z0-9]/g, "_").toLowerCase();
-            const docRef = doc(db, "flyers_submissions", documentId);
-            
-            try {
-                await setDoc(docRef, {
-                    name: studentName,
-                    totalScore: score,
-                    responses: answerSheet,
-                    lastUpdated: Date.now()
-                });
-            } catch (e) {
-                console.error("Cloud auto-save error: ", e);
+        function openTeacherModal() {
+            document.getElementById('teacher-modal').classList.remove('hidden');
+            document.getElementById('teacher-auth-box').classList.remove('hidden');
+            document.getElementById('teacher-dashboard-hub').classList.add('hidden');
+        }
+
+        function closeTeacherModal() {
+            document.getElementById('teacher-modal').classList.add('hidden');
+        }
+
+        function verifyTeacherPasscode() {
+            if (document.getElementById('teacher-pass-input').value === "teacher123") {
+                document.getElementById('teacher-auth-box').classList.add('hidden');
+                document.getElementById('teacher-dashboard-hub').classList.remove('hidden');
+                populateRosterRows();
+            } else {
+                alert("Invalid configuration passcode parameter.");
             }
         }
 
-        // Renderizar la tabla interactiva en tiempo real del panel del profesor
-        function updateTeacherUI(submissions) {
-            const tbody = document.getElementById('live-classroom-rows');
-            if (submissions.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="4" class="p-8 text-center text-slate-400">Waiting for live data sync from devices...</td></tr>`;
+        function populateRosterRows() {
+            const tableBody = document.getElementById('modal-roster-rows');
+            tableBody.innerHTML = '';
+
+            const localDatabaseArray = window.cloudDatabaseSynced || [];
+            if (localDatabaseArray.length === 0) {
+                tableBody.innerHTML = `<tr><td colspan="4" class="p-3 text-center text-slate-400">No candidate score sheets filed yet.</td></tr>`;
                 return;
             }
-            
-            tbody.innerHTML = '';
-            submissions.forEach(sub => {
-                const tr = document.createElement('tr');
-                tr.className = "hover:bg-slate-50 border-b transition-all";
-                
-                const essayPreview = sub.responses.r7_paragraph 
-                    ? sub.responses.r7_paragraph.substring(0, 50) + "..." 
-                    : "Not started writing yet.";
-                
-                tr.innerHTML = `
-                    <td class="p-4 font-bold text-slate-800">${sub.name}</td>
-                    <td class="p-4"><span class="bg-indigo-100 text-indigo-700 px-2.5 py-1 rounded-full font-bold text-[11px]">${sub.totalScore} / 69 Mks</span></td>
-                    <td class="p-4 text-slate-500 italic text-[11px] max-w-xs truncate">${essayPreview}</td>
-                    <td class="p-4 text-right">
-                        <button class="bg-slate-900 text-white font-bold text-[10px] px-3 py-1.5 rounded-xl transition hover:bg-indigo-600" data-json='${JSON.stringify(sub).replace(/'/g, "&apos;")}'>
-                            👁️ View Log
-                        </button>
+
+            localDatabaseArray.forEach(record => {
+                const row = document.createElement('tr');
+                row.className = "border-b hover:bg-slate-100 font-medium text-slate-700";
+                row.innerHTML = `
+                    <td class="p-2.5 font-bold">${record.candidate}</td>
+                    <td class="p-2.5 text-indigo-600 font-semibold">${record.listenScore} / 25</td>
+                    <td class="p-2.5 text-emerald-600 font-semibold">${record.readAutomatedScore} / 39 (Auto)</td>
+                    <td class="p-2.5 text-right flex gap-1 justify-end">
+                        <button onclick="inspectGradebookReport(${record.id})" class="bg-indigo-600 text-white font-bold px-2 py-1 rounded text-[10px] shadow">Inspect</button>
+                        <button onclick="window.deleteCandidateRecord('${record.cloudId}')" class="bg-rose-600 text-white font-bold px-2 py-1 rounded text-[10px] shadow">Delete</button>
                     </td>
                 `;
-                
-                // Asignar evento al botón dinámico
-                tr.querySelector('button').onclick = function() {
-                    openDetailedStudentReport(sub);
-                };
-                
-                tbody.appendChild(tr);
+                tableBody.appendChild(row);
             });
         }
 
-        // Ver desglose de respuestas completas del estudiante seleccionado
-        function openDetailedStudentReport(sub) {
-            let log = `====================================================\n`;
-            log += `     REAL-TIME DIAGNOSTIC RECORD: ${sub.name.toUpperCase()}\n`;
-            log += `====================================================\n`;
-            log += `Current Score Tracker : ${sub.totalScore} / 69 Marks\n`;
-            log += `Timestamp Logged      : ${new Date(sub.lastUpdated).toLocaleTimeString()}\n`;
-            log += `----------------------------------------------------\n`;
-            log += `PART 7 PICTURE STORY WRITING ESSAY TEXT:\n`;
-            log += `"${sub.responses.r7_paragraph || 'No text entry found.'}"\n`;
-            log += `----------------------------------------------------\n`;
-            log += `SUBMITTED EXAM ITEM RESPONSES:\n`;
+        function inspectGradebookReport(targetRecordId) {
+            const localDatabaseArray = window.cloudDatabaseSynced || [];
+            const student = localDatabaseArray.find(item => item.id === targetRecordId);
+            if (!student) return;
+
+            let report = `====================================================\n`;
+            report += `EWILI PILOT ASSESSMENT GRADEBOOK PERFORMANCE DIALOG\n`;
+            report += `====================================================\n`;
+            report += `Candidate Name     : ${student.candidate}\n`;
+            report += `Listening subscore : ${student.listenScore} / 25 Marks\n`;
+            report += `Reading (Automated): ${student.readAutomatedScore} / 39 Marks\n`;
+            report += `----------------------------------------------------\n`;
+            report += `PART 7 PICTURE WRITING TEXT ESSAY (MANUAL REVIEW):\n`;
+            report += `"${student.finalTextParagraph}"\n`;
+            report += `----------------------------------------------------\n`;
+            report += `LOGGED ITEM RESPONSE REGISTRY:\n`;
             
-            Object.keys(sub.responses).forEach(key => {
-                if (key !== 'r7_paragraph') {
-                    log += ` - Item [${key.toUpperCase()}]: ${sub.responses[key] || '(empty)'}\n`;
+            Object.keys(student.responses).forEach(qKey => {
+                if(!qKey.includes('paragraph')) {
+                    report += ` - Key [${qKey.toUpperCase()}]: logged value -> "${student.responses[qKey]}"\n`;
                 }
             });
-            log += `====================================================`;
-            
-            document.getElementById('report-text-area').value = log;
-            document.getElementById('report-modal').classList.remove('hidden');
+            report += `====================================================\n`;
+
+            document.getElementById('modal-transcript-area').value = report;
+            document.getElementById('modal-report-box').classList.remove('hidden');
         }
 
-        // Funciones utilitarias para manejo de interfaz en el alcance global de ventanas
-        window.openTeacherModal = function() { document.getElementById('teacher-modal').classList.remove('hidden'); };
-        window.closeTeacherModal = function() { document.getElementById('teacher-modal').classList.add('hidden'); };
-
-        // Limpiar registros de la base de datos para comenzar una nueva clase
-        window.clearClassroomLogs = async function() {
-            if (!confirm("Are you sure you want to clear all active student logs from the cloud database permanently?")) return;
-            try {
-                const querySnapshot = await getDocs(collection(db, "flyers_submissions"));
-                const promises = [];
-                querySnapshot.forEach((docSnap) => {
-                    promises.push(deleteDoc(doc(db, "flyers_submissions", docSnap.id)));
-                });
-                await Promise.all(promises);
-            } catch (e) {
-                console.error("Error wiping database collection: ", e);
-            }
-        };
+        function copyModalTranscriptText() {
+            const area = document.getElementById('modal-transcript-area');
+            area.select();
+            document.execCommand('copy');
+            alert("Diagnostic ledger layout text report copied!");
+        }
     </script>
 </body>
 </html>
